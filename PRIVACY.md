@@ -1,8 +1,8 @@
 # Meshron Privacy Policy
 
-_Last updated: 24 November 2026_
+_Last updated: 14 December 2026_
 
-Meshron is a messaging app by xalvxnLab, for Android and Windows. It is built so we hold as little about you as possible. This page explains what is collected, why, who else is involved, and your choices. The same policy is shown in the app (Me → Settings → Privacy Policy).
+Meshron is a messaging app by xalvxn Arkhive, for Android and Windows. It is built so we hold as little about you as possible. This page explains what is collected, why, who else is involved, and your choices. The same policy is shown in the app (Me → Settings → Privacy Policy).
 
 ## Chats, calls and moments
 
@@ -15,21 +15,22 @@ If you create a Meshron account, our server stores:
 - your username and public ID,
 - your email address (for sign-in codes and account recovery),
 - a one-way hash of a key made from your password (never the password itself),
-- a locked copy of your identity that only your password can open.
+- a locked copy of your identity that only your password can open,
+- your birthday, if you gave one (see below).
 
 Anonymous mode never uses the server.
 
 ## Your profile, reels and lives
 
-Your name, @username, photo, bio, public videos, lives, likes, comments, follows and reposts are **public**. They are shared with the people who view them. Your saved and liked lists stay on your device.
+Your name, @username, photo, bio, public videos, lives, likes, comments, follows and reposts are **public**. They are shared with the people who view them. Your saved and liked lists stay on your device. You can make your account **private**: then only followers you approve see your videos in Meshron (people who already follow you stay).
 
 ## Your birthday
 
-Asked once, after you create your account. It is kept **only on your device**, is not shown on your profile and is not sent to our servers. It is used to check that you are old enough to use Meshron (13, or older where the law requires) and whether you may create or join 18+ groups.
+Asked once, after you create your account. It is kept on your device and, if you have a Meshron account, our server may save it with your account so a new phone doesn't ask again. It is not shown on your profile. Deleting your account deletes it from our server. It is used to check that you are old enough to use Meshron (13, or older where the law requires) and whether you may create or join 18+ groups.
 
 ## Location
 
-- **Emergency SOS:** only when you trigger it, your message and your **precise location** (a map link with your coordinates) are sent to your Meshron contacts as an urgent, end-to-end encrypted message. You can also choose to send it as a text message (SMS) from your phone. Meshron's servers don't receive or keep it.
+- **Emergency SOS:** only when you trigger it, your message and your **precise location** (a map link with your coordinates) are sent, as an urgent end-to-end encrypted message, **only to the Meshron contacts you picked for SOS** (in the SOS screen; nobody gets it until you pick them). You can also choose to send it as a text message (SMS) from your phone. Meshron's servers don't receive or keep it.
 - **Nearby suggestions:** off unless you turn it on. When on, your device shares only a rough area (a square of about 5 km), never your exact location, with Meshron users in the same area.
 
 ## AI features
@@ -40,6 +41,14 @@ Meshron AI (the AI chat, @meshronai in groups, translation, captions, smart repl
 - **Google** (Gemini, for text and pictures).
 
 Meshron does not use what you send to build a profile of you. A daily limit is counted per account.
+
+## GIFs and songs
+
+GIFs and stickers come from **GIPHY**. When you open the GIF picker, search it or see a GIF, GIPHY receives your search words, your IP address, which GIFs you see or pick and, on Android, an ID its software makes for the app. GIPHY uses this to show GIFs and measure their use, under its own privacy policy.
+
+The song library comes from **Jamendo**, which receives your song searches and your IP address.
+
+Neither gets your name, your @username or your chats from us.
 
 ## Automatic safety checks
 
@@ -63,6 +72,8 @@ We use a small number of service providers, only to run the features above:
 | Groq | AI answers and safety checks |
 | Google (Gemini) | AI answers and pictures |
 | Brevo, Resend | Sending sign-in and recovery codes by email |
+| GIPHY | GIFs and stickers |
+| Jamendo | The song library |
 
 We don't sell or rent your data to anyone.
 
@@ -80,7 +91,7 @@ No ads, no selling or renting your data, no tracking across other apps, no analy
 
 ## Your rights
 
-You can download your data (Settings → Your data), correct your profile, and delete your account and everything on your device. Depending on where you live you may have more rights, such as access, objection or a complaint to a data-protection authority. Contact us to use them.
+You can download your data (Settings → Your data), correct your profile, and delete your account ([how to](DELETE-ACCOUNT)) and everything on your device. Depending on where you live you may have more rights, such as access, objection or a complaint to a data-protection authority. Contact us to use them.
 
 ## Children
 
