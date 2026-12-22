@@ -1,6 +1,6 @@
 # Meshron Privacy Policy
 
-_Last updated: 14 December 2026_
+_Last updated: 15 December 2026_
 
 Meshron is a messaging app by xalvxn Arkhive, for Android and Windows. It is built so we hold as little about you as possible. This page explains what is collected, why, who else is involved, and your choices. The same policy is shown in the app (Me → Settings → Privacy Policy).
 
@@ -23,6 +23,18 @@ Anonymous mode never uses the server.
 ## Your profile, reels and lives
 
 Your name, @username, photo, bio, public videos, lives, likes, comments, follows and reposts are **public**. They are shared with the people who view them. Your saved and liked lists stay on your device. You can make your account **private**: then only followers you approve see your videos in Meshron (people who already follow you stay).
+
+So a public video still plays when every device that has it is off, a copy of it is kept by our video host, Bunny. People whose app plays that copy connect to Bunny, which sees their IP address. Bunny gets the video and a random ID, not your name or caption. Deleting the video, making your account private or deleting your account deletes the copy. Private accounts and "only me" videos are never copied.
+
+When you go live, our server keeps that you are live, the title and the start and end times (30 days), so people can find it and it ends for everyone if your device disappears.
+
+## Who is online
+
+While Meshron is open, it stays connected to our server, so the server knows you are online and which of its members are in your contacts (by shortened ID). It shows you as online only to people who have you as a contact and whom you have as a contact. This is kept in memory while you are connected and never saved. Anonymous mode never connects.
+
+## Partner codes
+
+If you enter a partner code when you sign up, our server keeps which code you used, when you joined, the last day you opened Meshron and on how many days. The partner sees totals only, never who you are. Deleting your account removes your username from this record.
 
 ## Your birthday
 
@@ -69,6 +81,7 @@ We use a small number of service providers, only to run the features above:
 | Provider | What for |
 |---|---|
 | Cloudflare | Hosts Meshron's servers and stores account data |
+| Bunny | Copies of public videos |
 | Groq | AI answers and safety checks |
 | Google (Gemini) | AI answers and pictures |
 | Brevo, Resend | Sending sign-in and recovery codes by email |
@@ -86,6 +99,7 @@ No ads, no selling or renting your data, no tracking across other apps, no analy
 - **Account data:** until you delete your account.
 - **Email codes:** expire after 10 minutes.
 - **Moderation notices:** 90 days.
+- **Cloud copies of public videos:** until you delete the video, make your account private or delete your account.
 - **Reports and decisions:** as long as needed to keep Meshron safe and to meet legal duties.
 - **Messages:** follow your own settings, for example disappearing messages.
 
